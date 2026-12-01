@@ -89,6 +89,9 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   follow the owner's rule: **over 6 h → 30 + 15 min; over 4 h up to and incl. 6 h → 30 min; 4 h or less → none** (owner
   corrected: exactly 4 h = no break) (`paidMins`; `fmtHrs` = **decimal** hours, e.g. 6.25 h, owner). Follows edits. **The sheet's 30 / 15 columns, print and Excel are NOT changed** (owner chose
   "hours only").
+  **Who's in shift cards** (V2.28.0, owner) show "**39.5 h worked**" under "most at once": hours worked **inside the card's
+  times** (owner chose this over "by start time"), each person's breaks shared out over their shift (overlap × paid/length),
+  incl. the night before's overnight crew; rounded to the nearest 0.25 h. Evening and Overnight share 23:00–23:30.
 - **"Who's in" staffing view** (V2.18.0, screen only — never printed, not in Excel). **Hidden:** a **glowing gold**
   flag (no border, soft shine) sits **tucked** behind the sheet above the day flags (only a **"?"** on it — V2.20.4; tapping it while tucked shows a yellow "Access restricted 🚫" note — V2.22.1)
   so people wonder what it is. **Tap the left clipboard's logo once → PIN box → the Who's in PIN** (a separate
