@@ -248,6 +248,7 @@ Since V2.16.1 the switches redraw the sheet on the right **instantly** (before, 
 - Shift count in the crew summary (removed). Colour swatch icons (removed).
 - Big pen cursor, dot cursor, pen with click sparks; realistic chrome clip; folder tabs; ☰ menu;
   on-screen PIN keypad (PIN is typed into four rings); right-panel placeholder before upload.
+- Crossing out the 30 / 15 on the sheet for short shifts (line-through or X; mocked up Dec 2026) — owner: "leave that".
 - Print-which-days picker (#8) — not wanted for now. Icon-only download button (first rejected as too empty, then chosen by the owner in V2.22.0);
   Download/Print half-width or tile buttons with words (options A/B) — icon-only big blocks chosen later (V2.22.0).
 
