@@ -11,7 +11,7 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - Output: an **Excel download** (one worksheet per day) and a **Print** button (one A4 page per day).
 - The app is used **only to make and print the breaksheet** — no live, during-shift use.
 - Hosted from the `main` branch of `H-MCD/MCD7012-Breaksheet` (whatever is on `main` is live).
-- Current version: **V2.29.3** (shown at the bottom of the left clipboard).
+- Current version: **V2.29.4** (shown at the bottom of the left clipboard).
 
 ## Owner's rules (always follow)
 1. **Never change the Excel download** (`buildWorkbook()` — cells, fonts, widths, page setup, file name)
@@ -66,7 +66,7 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - Everything else is client-side. Per-browser settings in `localStorage`:
   `bs7012.hlMgr`, `bs7012.boldEnd`, `bs7012.rings`, `bs7012.hrs` (show hours next to shifts), `bs7012.rules2` (this device's copy of the shared Staffing rules). (`bs7012.rules` = never-released per-day version; deleted on load.) (`bs7012.whoLock` = removed Who's in PIN lock; deleted on load.) (`bs7012.printRev` = removed Print last day first; deleted on load.) (`bs7012.session` = removed V2.25.0 auto-save; the app now deletes it on load.) (`bs7012.hiStyle*` = removed Bold/Darker choice; now ignored.) (`bs7012.look` was used by the removed Colours setting; now ignored.)
 
-## Current features (V2.29.3)
+## Current features (V2.29.4)
 **Layout / look ("desk")**
 - Left: wooden **clipboard** with title "Breaksheet Download", two upload boxes, then **two big half-width brown buttons**
   (raised: top shine, dark bottom edge, sink while pressed — no animation) with **embossed / stamped** gold-cream
@@ -90,7 +90,7 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   follow the owner's rule: **over 6 h → 30 + 15 min; over 4 h up to and incl. 6 h → 30 min; 4 h or less → none** (owner
   corrected: exactly 4 h = no break) (`paidMins`; `fmtHrs` = **decimal** hours, e.g. 6.25 h, owner). Follows edits. **The sheet's 30 / 15 columns, print and Excel are NOT changed** (owner chose
   "hours only").
-  **Who's in shift cards** (V2.28.0, owner) show "**39.5 h worked**" under "most at once" = **hours on the floor during the
+  **Who's in shift cards** (V2.28.0, owner) show "**39.5 h**" under "most at once" (the word "worked" was removed in V2.29.4, owner) = **hours on the floor during the
   card's own times** (Morning 05–11, Day 11–19, Evening 19–23:30, Overnight 23–07), **including the night before's overnight
   crew**, each person's breaks shared out over their shift, rounded to the nearest 0.25 h. These deliberately **do NOT add up**
   to the ribbon's day total (owner chose this, "option 2", after trying an add-up version: ribbon = hours of shifts starting
@@ -283,4 +283,4 @@ V2.12.0 "what was read" summaries (renumbered by owner) · 2.12.1 hairline grid 
 2.18.0 was used on the branch for the never-released hover-only Settings corner) · 2.18.2 phones: sheet on top + clip
 opens the PIN; PIN boxes show dots (●), never the digits · 2.18.3 Who's in: green = starting, red = going home;
 names before the "N in" count · 2.18.4 Who's in lists starters' names too (green ↑ / red ↓) · 2.19.0 Closing check sticky note · 2.20.0 "Heads up" note also flags a short evening (≤ 8 in, 19:00–23:00) · 2.20.1 also a short Day (≤ 8 in, 11:00–19:00) · 2.20.2 note follows the tapped shift card · 2.20.3 iPhone fix: ✗ / cross-out line pinned to the last cell · 2.20.4 "?" on the tucked gold flag · 2.20.5 Fri/Sat short-staff limit 9 or fewer · 2.21.0 change a name on the sheet · 2.21.1 name box offers report names · 2.22.0 Download / Print as two big brown icon-only buttons (owner's request; tan / cream options declined), embossed
-icons, Ctrl/⌘+S / Ctrl/⌘+P shortcuts · 2.22.1 tucked flag says "Access restricted 🚫" · 2.23.0 same-person-two-spellings warning · 2.24.0 "Print last day first" switch · 2.25.0 auto-save of reports + edits on the device (quiet, no notes) · 2.25.1 auto-save removed (owner); same report added again keeps the edits · 2.26.0 Christmas hat on the title (27 Nov – 31 Dec) · 2.27.0 Staffing rules: your own rules per days / event date / times with minimum + good number, on/off, skip dates, shared on every device · 2.27.1 "Print last day first" switch removed (owner) · 2.27.2 Staffing rules moved from Settings into Who's in · 2.27.3 starting rules = the old Day / Evening checks only; editor reduced to name, days, times, short at / tight at; 15 min or less shown dimmer · 2.27.4 "Staffing rules" renamed "Parameters" · 2.28.0 hours worked per person (screen) and per day on the flags · 2.28.1 Who's in PIN removed (always available) · 2.29.0 Mon–Sun week total of hours in Who's in · 2.29.1 logo tap untucks Who's in again (no PIN) · 2.29.2 "tap a shift to see…" hint removed from the Who's in heading (now just "34 people on this day") · 2.29.3 "Saved on this device only — the Google script needs the update" message removed.
+icons, Ctrl/⌘+S / Ctrl/⌘+P shortcuts · 2.22.1 tucked flag says "Access restricted 🚫" · 2.23.0 same-person-two-spellings warning · 2.24.0 "Print last day first" switch · 2.25.0 auto-save of reports + edits on the device (quiet, no notes) · 2.25.1 auto-save removed (owner); same report added again keeps the edits · 2.26.0 Christmas hat on the title (27 Nov – 31 Dec) · 2.27.0 Staffing rules: your own rules per days / event date / times with minimum + good number, on/off, skip dates, shared on every device · 2.27.1 "Print last day first" switch removed (owner) · 2.27.2 Staffing rules moved from Settings into Who's in · 2.27.3 starting rules = the old Day / Evening checks only; editor reduced to name, days, times, short at / tight at; 15 min or less shown dimmer · 2.27.4 "Staffing rules" renamed "Parameters" · 2.28.0 hours worked per person (screen) and per day on the flags · 2.28.1 Who's in PIN removed (always available) · 2.29.0 Mon–Sun week total of hours in Who's in · 2.29.1 logo tap untucks Who's in again (no PIN) · 2.29.2 "tap a shift to see…" hint removed from the Who's in heading (now just "34 people on this day") · 2.29.3 "Saved on this device only — the Google script needs the update" message removed · 2.29.4 "worked" removed from the shift card hours ("39.5 h").
