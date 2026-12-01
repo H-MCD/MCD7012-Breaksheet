@@ -11,7 +11,7 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - Output: an **Excel download** (one worksheet per day) and a **Print** button (one A4 page per day).
 - The app is used **only to make and print the breaksheet** — no live, during-shift use.
 - Hosted from the `main` branch of `H-MCD/MCD7012-Breaksheet` (whatever is on `main` is live).
-- Current version: **V2.29.0** (shown at the bottom of the left clipboard).
+- Current version: **V2.29.1** (shown at the bottom of the left clipboard).
 
 ## Owner's rules (always follow)
 1. **Never change the Excel download** (`buildWorkbook()` — cells, fonts, widths, page setup, file name)
@@ -65,7 +65,7 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - Everything else is client-side. Per-browser settings in `localStorage`:
   `bs7012.hlMgr`, `bs7012.boldEnd`, `bs7012.rings`, `bs7012.hrs` (show hours next to shifts), `bs7012.rules2` (this device's copy of the shared Staffing rules). (`bs7012.rules` = never-released per-day version; deleted on load.) (`bs7012.whoLock` = removed Who's in PIN lock; deleted on load.) (`bs7012.printRev` = removed Print last day first; deleted on load.) (`bs7012.session` = removed V2.25.0 auto-save; the app now deletes it on load.) (`bs7012.hiStyle*` = removed Bold/Darker choice; now ignored.) (`bs7012.look` was used by the removed Colours setting; now ignored.)
 
-## Current features (V2.29.0)
+## Current features (V2.29.1)
 **Layout / look ("desk")**
 - Left: wooden **clipboard** with title "Breaksheet Download", two upload boxes, then **two big half-width brown buttons**
   (raised: top shine, dark bottom edge, sink while pressed — no animation) with **embossed / stamped** gold-cream
@@ -75,8 +75,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   bottom when few names). Phones: flowing sheet instead of A4, and (V2.18.1) only **name + time** columns — the
   left note column and the 30 / 15 columns are hidden on phones (notes show under the name; a slim end slot keeps
   the ✗). Screen only: computer view, print and Excel unchanged.
-  Phones only: once a report is loaded the **black clipboard moves to the top** (`#view-main.loaded`), and (the metal-clip
-  PIN tap was removed with the Who's in PIN in V2.28.1). Computers unchanged.
+  Phones only: once a report is loaded the **black clipboard moves to the top** (`#view-main.loaded`), and tapping
+  its **metal clip** does the same as tapping the logo (untuck / tuck Who's in, no PIN since V2.28.1). Computers unchanged.
 - **Sticky index flags** pick the day; only the selected flag sits on the page. Since V2.16.0 the flags
   **stick out past the black clipboard** (board is standard width: 26px padding both sides, `margin-right:94px`
   leaves room for the flags) and show the **number of people in brackets**, e.g. `Sat 14 (50)` (screen only).
@@ -98,8 +98,9 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   ribbon day totals for **Monday–Sunday of the viewed day's week only** (owner), days in the report only; a grey line names
   the days of that week missing from the report ("Mon 9, Tue 10 aren't in this report").
 - **"Who's in" staffing view** (V2.18.0, screen only — never printed, not in Excel). **V2.28.1: the Who's in PIN was REMOVED
-  by the owner** — the gold "Who's in" flag is always out (`const whoUnlocked = true`), the logo / phone clip no longer
-  open a PIN box, `whoTap` / `whoPinCheck` / `WHO_PIN_HASH` deleted, `bs7012.whoLock` deleted on load. Parameters are
+  by the owner** (`whoPinCheck` / `WHO_PIN_HASH` deleted, `bs7012.whoLock` deleted on load). **V2.29.1 (owner): the flag is
+  tucked again by default** and **tapping the logo (phones: the metal clip) untucks it straight away — no PIN**; tap again
+  tucks it back; a reload tucks it; tapping the tucked "?" still says "Access restricted 🚫" (`whoTap` toggles `whoUnlocked`). Parameters are
   therefore visible to anyone; **saving** them still needs the manager PIN. (History below.) **Was hidden:** a **glowing gold**
   flag (no border, soft shine) sits **tucked** behind the sheet above the day flags (only a **"?"** on it — V2.20.4; tapping it while tucked shows a yellow "Access restricted 🚫" note — V2.22.1)
   so people wonder what it is. **Tap the left clipboard's logo once → PIN box → the Who's in PIN** (a separate
@@ -281,4 +282,4 @@ V2.12.0 "what was read" summaries (renumbered by owner) · 2.12.1 hairline grid 
 2.18.0 was used on the branch for the never-released hover-only Settings corner) · 2.18.2 phones: sheet on top + clip
 opens the PIN; PIN boxes show dots (●), never the digits · 2.18.3 Who's in: green = starting, red = going home;
 names before the "N in" count · 2.18.4 Who's in lists starters' names too (green ↑ / red ↓) · 2.19.0 Closing check sticky note · 2.20.0 "Heads up" note also flags a short evening (≤ 8 in, 19:00–23:00) · 2.20.1 also a short Day (≤ 8 in, 11:00–19:00) · 2.20.2 note follows the tapped shift card · 2.20.3 iPhone fix: ✗ / cross-out line pinned to the last cell · 2.20.4 "?" on the tucked gold flag · 2.20.5 Fri/Sat short-staff limit 9 or fewer · 2.21.0 change a name on the sheet · 2.21.1 name box offers report names · 2.22.0 Download / Print as two big brown icon-only buttons (owner's request; tan / cream options declined), embossed
-icons, Ctrl/⌘+S / Ctrl/⌘+P shortcuts · 2.22.1 tucked flag says "Access restricted 🚫" · 2.23.0 same-person-two-spellings warning · 2.24.0 "Print last day first" switch · 2.25.0 auto-save of reports + edits on the device (quiet, no notes) · 2.25.1 auto-save removed (owner); same report added again keeps the edits · 2.26.0 Christmas hat on the title (27 Nov – 31 Dec) · 2.27.0 Staffing rules: your own rules per days / event date / times with minimum + good number, on/off, skip dates, shared on every device · 2.27.1 "Print last day first" switch removed (owner) · 2.27.2 Staffing rules moved from Settings into Who's in · 2.27.3 starting rules = the old Day / Evening checks only; editor reduced to name, days, times, short at / tight at; 15 min or less shown dimmer · 2.27.4 "Staffing rules" renamed "Parameters" · 2.28.0 hours worked per person (screen) and per day on the flags · 2.28.1 Who's in PIN removed (always available) · 2.29.0 Mon–Sun week total of hours in Who's in.
+icons, Ctrl/⌘+S / Ctrl/⌘+P shortcuts · 2.22.1 tucked flag says "Access restricted 🚫" · 2.23.0 same-person-two-spellings warning · 2.24.0 "Print last day first" switch · 2.25.0 auto-save of reports + edits on the device (quiet, no notes) · 2.25.1 auto-save removed (owner); same report added again keeps the edits · 2.26.0 Christmas hat on the title (27 Nov – 31 Dec) · 2.27.0 Staffing rules: your own rules per days / event date / times with minimum + good number, on/off, skip dates, shared on every device · 2.27.1 "Print last day first" switch removed (owner) · 2.27.2 Staffing rules moved from Settings into Who's in · 2.27.3 starting rules = the old Day / Evening checks only; editor reduced to name, days, times, short at / tight at; 15 min or less shown dimmer · 2.27.4 "Staffing rules" renamed "Parameters" · 2.28.0 hours worked per person (screen) and per day on the flags · 2.28.1 Who's in PIN removed (always available) · 2.29.0 Mon–Sun week total of hours in Who's in · 2.29.1 logo tap untucks Who's in again (no PIN).
