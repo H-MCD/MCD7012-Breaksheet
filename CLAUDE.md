@@ -63,7 +63,7 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   stored in Script Property `STAFF_RULES`). **Owner must install it** (paste file, replace pin-check.gs, add 2 lines at
   the top of doGet, redeploy). Until then the page says "Saved on this device only — the Google script needs the update".
 - Everything else is client-side. Per-browser settings in `localStorage`:
-  `bs7012.hlMgr`, `bs7012.boldEnd`, `bs7012.rings`, `bs7012.whoLock`, `bs7012.rules2` (this device's copy of the shared Staffing rules). (`bs7012.rules` = never-released per-day version; deleted on load.) (`bs7012.printRev` = removed Print last day first; deleted on load.) (`bs7012.session` = removed V2.25.0 auto-save; the app now deletes it on load.) (`bs7012.hiStyle*` = removed Bold/Darker choice; now ignored.) (`bs7012.look` was used by the removed Colours setting; now ignored.)
+  `bs7012.hlMgr`, `bs7012.boldEnd`, `bs7012.rings`, `bs7012.whoLock`, `bs7012.hrs` (show hours next to shifts), `bs7012.rules2` (this device's copy of the shared Staffing rules). (`bs7012.rules` = never-released per-day version; deleted on load.) (`bs7012.printRev` = removed Print last day first; deleted on load.) (`bs7012.session` = removed V2.25.0 auto-save; the app now deletes it on load.) (`bs7012.hiStyle*` = removed Bold/Darker choice; now ignored.) (`bs7012.look` was used by the removed Colours setting; now ignored.)
 
 ## Current features (V2.28.0)
 **Layout / look ("desk")**
@@ -83,7 +83,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   Phones: flags stay inside the board, three lines (day / date / (count)).
   **V2.28.0: the brackets show the day's total HOURS worked instead of people** (owner), e.g. "Sat 14 (353.25 h)"; on
   computers the hours sit on a second small line under "Sat 14". Tooltip still gives the people count.
-- **Hours worked** (V2.28.0, owner; screen only — never printed, not in Excel): each shift cell shows a small grey
+- **Hours worked** (V2.28.0, owner; screen only — never printed, not in Excel): with the Settings switch **"Show hours
+  next to shifts"** (owner: "looks too much" → **off by default**, per device `bs7012.hrs`) each shift cell shows a small grey
   "6.25 h" after the time (`.hrs`; phones: on its own line under the time). Hours = shift length minus breaks, where breaks
   follow the owner's rule: **over 6 h → 30 + 15 min; over 4 h up to and incl. 6 h → 30 min; 4 h or less → none** (owner
   corrected: exactly 4 h = no break) (`paidMins`; `fmtHrs` = **decimal** hours, e.g. 6.25 h, owner). Follows edits. **The sheet's 30 / 15 columns, print and Excel are NOT changed** (owner chose
