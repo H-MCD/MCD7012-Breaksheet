@@ -81,12 +81,12 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   **stick out past the black clipboard** (board is standard width: 26px padding both sides, `margin-right:94px`
   leaves room for the flags) and show the **number of people in brackets**, e.g. `Sat 14 (50)` (screen only).
   Phones: flags stay inside the board, three lines (day / date / (count)).
-  **V2.28.0: the brackets show the day's total HOURS worked instead of people** (owner), e.g. "Sat 14 (353¼ h)"; on
+  **V2.28.0: the brackets show the day's total HOURS worked instead of people** (owner), e.g. "Sat 14 (353.25 h)"; on
   computers the hours sit on a second small line under "Sat 14". Tooltip still gives the people count.
 - **Hours worked** (V2.28.0, owner; screen only — never printed, not in Excel): each shift cell shows a small grey
-  "6¼ h" after the time (`.hrs`; phones: on its own line under the time). Hours = shift length minus breaks, where breaks
-  follow the owner's rule: **over 6 h → 30 + 15 min; 4 h up to and incl. 6 h → 30 min; under 4 h → none** (`paidMins`,
-  `fmtHrs` with ¼ ½ ¾). Follows edits. **The sheet's 30 / 15 columns, print and Excel are NOT changed** (owner chose
+  "6.25 h" after the time (`.hrs`; phones: on its own line under the time). Hours = shift length minus breaks, where breaks
+  follow the owner's rule: **over 6 h → 30 + 15 min; over 4 h up to and incl. 6 h → 30 min; 4 h or less → none** (owner
+  corrected: exactly 4 h = no break) (`paidMins`; `fmtHrs` = **decimal** hours, e.g. 6.25 h, owner). Follows edits. **The sheet's 30 / 15 columns, print and Excel are NOT changed** (owner chose
   "hours only").
 - **"Who's in" staffing view** (V2.18.0, screen only — never printed, not in Excel). **Hidden:** a **glowing gold**
   flag (no border, soft shine) sits **tucked** behind the sheet above the day flags (only a **"?"** on it — V2.20.4; tapping it while tucked shows a yellow "Access restricted 🚫" note — V2.22.1)
