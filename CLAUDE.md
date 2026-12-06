@@ -243,6 +243,9 @@ Since V2.16.1 the switches redraw the sheet on the right **instantly** (before, 
 - Settings corner hidden until mouse-over (built as V2.18.0 on the branch, owner said don't push; undone).
   Hints for it (peeking corner, "settings ↘" note, text link, Settings sticky flag, word on the clip) — not wanted.
 - Colour looks mocked up Dec 2026 and NOT picked: yellow / black / lavender, brown / gold / amber.
+- Words on the Download / Print buttons (Dec 2026 mock-ups): A word under icon, B word beside, C words only, D brass
+  nameplate, E keyboard key + Ctrl S/P, F label band, K round seal, L neon, M stitched leather; smart-button ideas (G "Print ·
+  8 pages", H done stamp, I step states, J warning badge) — owner: "leave it as it is" (icons only).
 - Snowflakes on the desk until 25 Dec — owner: "no snowflakes" (started, stopped, never saved).
 - Christmas day flags with 7 colours + ★ ❄ symbols + candy-cane flag (mocked up Dec 2026) — owner: "no, go back" (keep red / green / cream).
 - Colours setting in Settings (V2.14.0, reverted in V2.14.1). Bold/Darker highlight style (removed V2.17.0). Paper-curl page turn (off in V2.14.2).
