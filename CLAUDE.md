@@ -175,7 +175,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - **Christmas colours** (V2.30.0, owner chose "black, green and red" after mock-ups of that, yellow/black/lavender and
   brown/gold/amber): from **27 Nov to 25 Dec** each year (device date) JS adds `html.xmas` → left clipboard (front and Settings
   back) deep green `#1E5A39` with cream title, Download/Print buttons black with red icons, SETTINGS / BACK fold corners green, day flags take turns red /
-  green / cream. Screen only; print and Excel unchanged. 26 Dec onwards = normal wood look again.
+  green / cream. Red = deep Christmas red (owner: the first red "looks like orange"): icons `#E3192F`, red flags `#C8102E`
+  with cream writing, Settings switches `#C8102E` during the Christmas window. Screen only; print and Excel unchanged. 26 Dec onwards = normal wood look again.
 - Heading font Fraunces; handwriting Kalam (notes, flags); blue pen colour `#1F3FBF`; rust `#C2410C`.
 
 **Reading reports**
