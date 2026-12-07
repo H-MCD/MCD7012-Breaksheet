@@ -11,7 +11,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - Output: an **Excel download** (one worksheet per day) and a **Print** button (one A4 page per day).
 - The app is used **only to make and print the breaksheet** — no live, during-shift use.
 - Hosted from the `main` branch of `H-MCD/MCD7012-Breaksheet` (whatever is on `main` is live).
-- Current version: **V2.31.0** (shown at the bottom of the left clipboard).
+- Current version: **V2.31.0** live on main (shown at the bottom of the left clipboard); the branch preview is **V2.31.1**
+  (= V2.31.0 + the waiting row fix).
 
 ## Owner's rules (always follow)
 1. **Never change the Excel download** (`buildWorkbook()` — cells, fonts, widths, page setup, file name)
@@ -278,7 +279,7 @@ Since V2.16.1 the switches redraw the sheet on the right **instantly** (before, 
   Download/Print half-width or tile buttons with words (options A/B) — icon-only big blocks chosen later (V2.22.0).
 
 ## Open / suggested next (owner hasn't chosen)
-- **PENDING PUSH:** the row-reading fix is on the branch only (will be V2.31.1), NOT on main. Owner: push it only when he
+- **PENDING PUSH:** the row-reading fix is on the branch only (branch = V2.31.1 = live V2.31.0 + row fix), NOT on main. Owner: push it only when he
   says **"push the row update"** (he wants to check it on the real 7–13 Dec report first). Week hours (V2.31.0) went live
   on its own, without the row fix (owner asked).
 - Swap summary says "1 cancelled" for a cancelled *drop* — offered rewording ("cancelled request").
