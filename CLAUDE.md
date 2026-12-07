@@ -11,8 +11,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - Output: an **Excel download** (one worksheet per day) and a **Print** button (one A4 page per day).
 - The app is used **only to make and print the breaksheet** — no live, during-shift use.
 - Hosted from the `main` branch of `H-MCD/MCD7012-Breaksheet` (whatever is on `main` is live).
-- Current version: **V2.31.0** live on main (shown at the bottom of the left clipboard); the branch preview is **V2.31.1**
-  (= V2.31.0 + the waiting row fix).
+- Current version: **V2.31.0** live on main (shown at the bottom of the left clipboard); the branch preview is **V2.32.0**
+  (= V2.31.0 + the waiting row fix + Week hours filters).
 
 ## Owner's rules (always follow)
 1. **Never change the Excel download** (`buildWorkbook()` — cells, fonts, widths, page setup, file name)
@@ -105,7 +105,10 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   viewed day tinted; header "Mon 19 Oct – Sun 25 Oct · 81 people · 1,640 h" (= the week total). Phones: name + "5 days" +
   total only. "← Back to Who's in". Screen only.
   **Search box** (owner asked) above the table: "Search a name" (`#wh-q`, `whQuery` kept when switching days), filters rows
-  live by any part of the name (spaces ignored), "No one by that name this week." when nothing matches.
+  live by any part of the name (spaces ignored), "No one matches." when nothing matches.
+  **Filters** (V2.32.0, owner): "Hours [any / less than / more than] [N] h" and "Days [any / fewer than / more than /
+  exactly] [N] days" (`whF`, kept when switching days; number box fades when "any"), combine with the search; blue line
+  "Showing 44 of 81 · 576.5 h" when filtered; "Clear" resets search + filters.
 - **"Who's in" staffing view** (V2.18.0, screen only — never printed, not in Excel). **V2.28.1: the Who's in PIN was REMOVED
   by the owner** (`whoPinCheck` / `WHO_PIN_HASH` deleted, `bs7012.whoLock` deleted on load). **V2.29.1 (owner): the flag is
   tucked again by default** and **tapping the logo (phones: the metal clip) untucks it straight away — no PIN**; tap again
@@ -279,7 +282,7 @@ Since V2.16.1 the switches redraw the sheet on the right **instantly** (before, 
   Download/Print half-width or tile buttons with words (options A/B) — icon-only big blocks chosen later (V2.22.0).
 
 ## Open / suggested next (owner hasn't chosen)
-- **PENDING PUSH:** the row-reading fix is on the branch only (branch = V2.31.1 = live V2.31.0 + row fix), NOT on main. Owner: push it only when he
+- **PENDING PUSH:** the row-reading fix is on the branch only (branch = V2.32.0 = live V2.31.0 + row fix + Week hours filters), NOT on main. Owner: push it only when he
   says **"push the row update"** (he wants to check it on the real 7–13 Dec report first). Week hours (V2.31.0) went live
   on its own, without the row fix (owner asked).
 - Swap summary says "1 cancelled" for a cancelled *drop* — offered rewording ("cancelled request").
