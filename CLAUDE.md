@@ -109,6 +109,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   **Filters** (V2.32.0, owner): "Hours [any / less than / more than] [N] h" and "Days [any / fewer than / more than /
   exactly] [N] days" (`whF`, kept when switching days; number box fades when "any"), combine with the search; blue line
   "Showing 44 of 81 · 576.5 h" when filtered; "Clear" resets search + filters.
+  The filter options are **hidden behind a funnel icon** next to the search box (owner: "only when I press the filter icon";
+  `#wh-ficon`, `whFOpen`, blue when open); a small orange dot on the icon means a filter is still on while hidden.
 - **"Who's in" staffing view** (V2.18.0, screen only — never printed, not in Excel). **V2.28.1: the Who's in PIN was REMOVED
   by the owner** (`whoPinCheck` / `WHO_PIN_HASH` deleted, `bs7012.whoLock` deleted on load). **V2.29.1 (owner): the flag is
   tucked again by default** and **tapping the logo (phones: the metal clip) untucks it straight away — no PIN**; tap again
