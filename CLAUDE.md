@@ -271,6 +271,8 @@ Since V2.16.1 the switches redraw the sheet on the right **instantly** (before, 
   Download/Print half-width or tile buttons with words (options A/B) — icon-only big blocks chosen later (V2.22.0).
 
 ## Open / suggested next (owner hasn't chosen)
+- **PENDING PUSH:** V2.30.2 (row-reading fix) is on the branch, NOT on main. Owner: push it only when he says
+  **"push the row update"** (he wants to check it on the real 7–13 Dec report first).
 - Swap summary says "1 cancelled" for a cancelled *drop* — offered rewording ("cancelled request").
 - Ask whether the black right clipboard should become lighter ("no dark background").
 - Ideas: breaks by shift length (print only);
