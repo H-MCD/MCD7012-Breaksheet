@@ -106,8 +106,9 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   total only. "← Back to Who's in". Screen only.
   **Search box** (owner asked) above the table: "Search a name" (`#wh-q`, `whQuery` kept when switching days), filters rows
   live by any part of the name (spaces ignored), "No one matches." when nothing matches.
-  **Filters** (V2.32.0, owner): "Hours [any / less than / more than] [N] h" and "Days [any / fewer than / more than /
-  exactly] [N] days" (`whF`, kept when switching days; number box fades when "any"), combine with the search; blue line
+  **Filters** (V2.32.0, owner): "Hours [any / less than / more than / between] [N] (and [M]) h" and "Days [any / fewer than /
+  more than / exactly / between] [N] (and [M]) days" — **between** (owner: "more than 20h and less than 40"): hours = more than N
+  and less than M; days = N to M inclusive; second box only shows for "between" (`hv2`/`dv2`) (`whF`, kept when switching days; number box fades when "any"), combine with the search; blue line
   "Showing 44 of 81 · 576.5 h" when filtered; "Clear" resets search + filters.
   The filter options are **hidden behind a funnel icon** next to the search box (owner: "only when I press the filter icon";
   `#wh-ficon`, `whFOpen`, blue when open); a small orange dot on the icon means a filter is still on while hidden.
