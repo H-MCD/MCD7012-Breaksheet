@@ -103,6 +103,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   (breaks off, `paidMins`) · **Total**, highest first, same person matched with `sameName`; days not in the report greyed,
   viewed day tinted; header "Mon 19 Oct – Sun 25 Oct · 81 people · 1,640 h" (= the week total). Phones: name + "5 days" +
   total only. "← Back to Who's in". Screen only.
+  **Search box** (owner asked) above the table: "Search a name" (`#wh-q`, `whQuery` kept when switching days), filters rows
+  live by any part of the name (spaces ignored), "No one by that name this week." when nothing matches.
 - **"Who's in" staffing view** (V2.18.0, screen only — never printed, not in Excel). **V2.28.1: the Who's in PIN was REMOVED
   by the owner** (`whoPinCheck` / `WHO_PIN_HASH` deleted, `bs7012.whoLock` deleted on load). **V2.29.1 (owner): the flag is
   tucked again by default** and **tapping the logo (phones: the metal clip) untucks it straight away — no PIN**; tap again
