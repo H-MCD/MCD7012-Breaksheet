@@ -200,7 +200,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   closes (and clears `#stock`). Nothing on the page shows it exists. Ready item list in the owner's **6 sections, in this order: Buns, Freezer, Desserts, Chiller, Dry, Warehouse** (owner;
   Buns / Freezer start empty; the first version's Boxes items went to Warehouse — assumed, not confirmed; `cleanStock` always
   rebuilds these 6 and moves items of any other section into Warehouse) — from the owner's 21 Dec handwritten list, `STOCK_DEF`, with that day's quantities): type a quantity (free text:
-  "3 boxes", "Few"), rename items, "+ add item", × remove (confirm), "Clear all quantities". **Only items with a quantity
+  "3 boxes", "Few"), rename items, "+ add item", × remove (confirm), **"New counts"** button at the top next to Print (owner) — asks, then clears every
+  quantity, items stay (replaced the "Clear all quantities" link). Items without a quantity show greyed with "–". **Only items with a quantity
   print.** Saved on the device (`bs7012.stock`) and, 1.2 s after each change, to the Google script **without a PIN** (owner's
   choice) via `action=stock_save&stock=JSON` / read with `action=stock` (`apps-script/stock-list.gs`, `handleStock_`, Script
   Property `STOCK_LIST`, newest `saved` wins). **Owner must install stock-list.gs** (paste + 2 lines at the top of doGet +
