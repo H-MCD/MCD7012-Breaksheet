@@ -197,8 +197,9 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
 - **Stock list** (V2.34.0, owner: "upload the stock list on my phone and print it using the computer"; "it shouldn't show
   anything on the page, no trace of it, open it using some shortcut key"): a hidden full-screen `<dialog id="stock">` —
   **computer: Ctrl+Alt+S (Mac ⌘+⌥+S) opens / closes it**, **phone: the app address ending in `#stock`** (bookmark it); Esc / ×
-  closes (and clears `#stock`). Nothing on the page shows it exists. Ready item list in 4 categories (Chiller, Dry, Desserts,
-  Boxes — from the owner's 21 Dec handwritten list, `STOCK_DEF`, with that day's quantities): type a quantity (free text:
+  closes (and clears `#stock`). Nothing on the page shows it exists. Ready item list in the owner's **6 sections, in this order: Buns, Freezer, Desserts, Chiller, Dry, Warehouse** (owner;
+  Buns / Freezer start empty; the first version's Boxes items went to Warehouse — assumed, not confirmed; `cleanStock` always
+  rebuilds these 6 and moves items of any other section into Warehouse) — from the owner's 21 Dec handwritten list, `STOCK_DEF`, with that day's quantities): type a quantity (free text:
   "3 boxes", "Few"), rename items, "+ add item", × remove (confirm), "Clear all quantities". **Only items with a quantity
   print.** Saved on the device (`bs7012.stock`) and, 1.2 s after each change, to the Google script **without a PIN** (owner's
   choice) via `action=stock_save&stock=JSON` / read with `action=stock` (`apps-script/stock-list.gs`, `handleStock_`, Script
@@ -208,7 +209,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   one table on the left half (Item 165 pt | Quantity 85 pt), shaded "Item / Quantity" row and shaded category rows,
   Helvetica/Arial, rows 14.1 pt shrinking if the list grows; page title "Stock list". Breaksheet print / Excel unchanged.
   Rules behind the list (owner): Chiller = Big Mac sauce, Big Tasty sauce and all drinks; Desserts = brownies, sugar donuts;
-  Dry = everything else; Boxes its own section.
+  Dry = everything else; Boxes items (Double Big Tasty, 5 Selects, McChicken, Quarter, Cheese sides, Pizza pies, Cheesy chicken
+  stack) are in Warehouse.
 - Heading font Fraunces; handwriting Kalam (notes, flags); blue pen colour `#1F3FBF`; rust `#C2410C`.
 
 **Reading reports**
