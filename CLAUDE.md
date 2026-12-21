@@ -203,7 +203,8 @@ without re-asking. Keep it up to date whenever a decision or feature changes.
   "3 boxes", "Few"), rename items, every section **always ends with an empty "Add item…" row** (dashed; typing in it makes it a real item and a new empty row
   appears under it — owner: "when I enter something on one row it should automatically get me another row"; replaced "+ add item";
   Enter: name → its quantity → next row's name; rows left completely empty are dropped on load), × remove (confirm), **"New counts"** button at the top next to Print (owner) — asks, then clears every
-  quantity, items stay (replaced the "Clear all quantities" link). Items without a quantity show greyed with "–". **Only items with a quantity
+  quantity, items stay (replaced the "Clear all quantities" link); **sent to the Google script straight away** (owner: "it should
+  also remove from the app script"), and any change still waiting is sent at once when the list is closed or the page is hidden (`stockFlush`). Items without a quantity show greyed with "–". **Only items with a quantity
   print.** Saved on the device (`bs7012.stock`) and, 1.2 s after each change, to the Google script **without a PIN** (owner's
   choice) via `action=stock_save&stock=JSON` / read with `action=stock` (`apps-script/stock-list.gs`, `handleStock_`, Script
   Property `STOCK_LIST`, newest `saved` wins). **Owner must install stock-list.gs** (paste + 2 lines at the top of doGet +
